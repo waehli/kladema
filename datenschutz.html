@@ -5,7 +5,7 @@
 <h1>Datenschutzerklärung Punchi Learn</h1>
 <p class="lead">Stand: 20. Dezember 2026</p>
 
-<p>Punchi Learn (früher «Kladema») ist eine Lern-App für Kinder (Rechnen, Deutsch, Klavier, Geografie, Spiele) mit dem Äffchen Punch. Uns ist wichtig, dass Kinder sicher lernen können. Darum sammelt die App so wenig Daten wie möglich.</p>
+<p>Punchi Learn (früher «Kladema») ist eine Lern-App für Kinder (Rechnen, Deutsch, Klavier, Geografie, Sachlernen, Wörter lernen in Englisch und Französisch, Spiele) mit dem Äffchen Punch. Uns ist wichtig, dass Kinder sicher lernen können. Darum sammelt die App so wenig Daten wie möglich.</p>
 
 <h2>Kurz gesagt</h2>
 <ul>
@@ -19,26 +19,31 @@
 <li><strong>Kinderprofile:</strong> Vorname oder Spitzname, gewähltes Tierbild, Sprache der App, Klasse (Vorschule bis 6. Klasse), Einstellungen (z. B. Zahlenraum, gelernte Buchstaben).</li>
 <li><strong>Geburtstag (freiwillig):</strong> Eltern können Tag und Monat des Geburtstags eintragen, das Jahr nur, wenn sie möchten. Er dient einzig dazu, dass Punch am Geburtstag gratuliert und Sterne schenkt. Der Geburtstag wird nicht ausgewertet, nicht weitergegeben und nie an die KI gesendet. Er lässt sich jederzeit im Profil wieder entfernen.</li>
 <li><strong>Lernfortschritt:</strong> Ergebnisse der Übungen und Spiele, Sterne, gekaufte Gegenstände auf Punchs Insel, Reisefortschritt, Übungstage am Klavier (Lied der Woche).</li>
-<li><strong>Eigene Lieder:</strong> Noten, die Eltern im Elternmodus erfassen oder importieren.</li>
+<li><strong>Eigene Lieder:</strong> Noten, die Eltern im Elternmodus erfassen, importieren oder von der Familie empfangen.</li>
+<li><strong>Wortlisten:</strong> Wörter in Deutsch und Englisch bzw. Französisch, die Eltern im Elternmodus eintragen oder abfotografieren.</li>
 </ul>
 <p>Diese Daten werden auf dem Gerät gespeichert und über Apples iCloud (CloudKit, private Datenbank) mit euren eigenen Geräten abgeglichen. Nur ihr habt Zugriff darauf; der Entwickler kann sie nicht einsehen. Ihr könnt Profile jederzeit im Elternmodus löschen; beim Löschen der App oder der iCloud-Daten in den iCloud-Einstellungen werden sie entfernt.</p>
 
-<h2>Elternmodus und Notenerkennung mit KI</h2>
-<p>Im Elternmodus können Eltern Klaviernoten fotografieren und von einer KI (Claude von Anthropic) erkennen lassen. Das ist freiwillig und nur möglich, wenn Eltern einen eigenen API-Schlüssel von Anthropic eintragen. Dann wird nur das Foto der Noten an Anthropic gesendet, keine Angaben zum Kind. Der Schlüssel wird nur im Schlüsselbund des Geräts gespeichert. Für die Verarbeitung bei Anthropic gelten deren Bedingungen und Datenschutzbestimmungen (<a href="https://www.anthropic.com/legal/privacy">anthropic.com/legal/privacy</a>). Kosten für die Nutzung des Schlüssels trägt dessen Inhaber.</p>
+<h2>Elternmodus und Erkennung mit KI</h2>
+<p>Im Elternmodus können Eltern Klaviernoten oder Wortlisten fotografieren und von einer KI (Claude von Anthropic) erkennen lassen. Das ist freiwillig und nur möglich, wenn Eltern einen eigenen API-Schlüssel von Anthropic eintragen. Dann wird nur das Foto der Noten bzw. der Wortliste an Anthropic gesendet, keine Angaben zum Kind. Das Foto wird in der App nicht gespeichert, nur das erkannte Ergebnis. Der Schlüssel wird nur im Schlüsselbund des Geräts gespeichert. Für die Verarbeitung bei Anthropic gelten deren Bedingungen und Datenschutzbestimmungen (<a href="https://www.anthropic.com/legal/privacy">anthropic.com/legal/privacy</a>). Kosten für die Nutzung des Schlüssels trägt dessen Inhaber.</p>
 
-<h2>Kamera, Mikrofon und Bluetooth</h2>
+<h2>Kamera, Bluetooth und lokales Netzwerk</h2>
 <ul>
-<li><strong>Kamera:</strong> nur im Elternmodus zum Fotografieren oder Scannen von Noten.</li>
+<li><strong>Kamera:</strong> nur im Elternmodus zum Fotografieren oder Scannen von Noten und Wortlisten.</li>
 <li><strong>Bluetooth:</strong> nur um ein E-Piano über Bluetooth-MIDI zu verbinden.</li>
 <li><strong>Handschrift:</strong> Beim Diktat wird die Handschrift direkt auf dem Gerät erkannt (Apple Vision). Nichts davon verlässt das Gerät.</li>
-<li><strong>Sprachausgabe:</strong> Punchs Stimme wird auf dem Gerät erzeugt.</li>
+<li><strong>Lokales Netzwerk (Zu zweit spielen):</strong> Beim Memory zu zweit verbinden sich zwei Geräte in der Nähe direkt miteinander (WLAN oder Bluetooth, verschlüsselt, ohne Internet und ohne Server). Übertragen werden nur der Vorname bzw. Spitzname des Profils, das Tierbild und die Spielzüge. Nach dem Spiel bleibt nichts davon auf dem anderen Gerät gespeichert. Die Verbindung kommt nur zustande, wenn sie auf beiden Geräten bestätigt wird.</li>
+<li><strong>Sprachausgabe:</strong> Punchs Stimme und die Aussprache der Wörter in Englisch und Französisch werden auf dem Gerät erzeugt.</li>
 </ul>
+
+<h2>Lieder teilen</h2>
+<p>Eltern können im Elternmodus ein eigenes Lied als Datei (.punchisong) teilen, z. B. per AirDrop oder Nachricht. Die Datei enthält nur Titel, Tempo und Noten des Liedes, keine Angaben zum Kind. Empfangene Lieder werden erst nach Bestätigung durch einen Erwachsenen (Eltern-Zugang) in die Liederbox übernommen. Wohin eine Datei geschickt wird, entscheidet ihr selbst; der Versand läuft über die jeweiligen Apple-Dienste.</p>
 
 <h2>Käufe</h2>
 <p>Einzelne Module können im Elternmodus über den App Store gekauft werden. Die Zahlung wickelt ausschliesslich Apple ab; wir erhalten keine Zahlungs- oder Personendaten.</p>
 
 <h2>Kinder</h2>
-<p>Punchi Learn richtet sich an Kinder ab dem Vorschulalter. Wir erheben wissentlich keine personenbezogenen Daten von Kindern über das oben Beschriebene hinaus. Käufe, Einstellungen und die KI-Funktion sind durch einen Eltern-Zugang geschützt.</p>
+<p>Punchi Learn richtet sich an Kinder ab dem Vorschulalter. Wir erheben wissentlich keine personenbezogenen Daten von Kindern über das oben Beschriebene hinaus. Käufe, Einstellungen, das Teilen von Liedern und die KI-Funktion sind durch einen Eltern-Zugang geschützt.</p>
 
 <h2>Kontakt</h2>
 <p>Fragen zum Datenschutz: <a href="mailto:kladema.open614@passfwd.com">kladema.open614@passfwd.com</a><br>Verantwortlich: Entwickler der App Punchi Learn, Schweiz (erreichbar über die obige Adresse)</p>
